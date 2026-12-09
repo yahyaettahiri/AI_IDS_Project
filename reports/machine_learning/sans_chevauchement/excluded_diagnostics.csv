@@ -1,0 +1,5 @@
+model,lignes_exclues,exclues_bien_classees,accuracy_exclues,lignes_conservees,conservees_bien_classees
+KNN,7603,7471,0.9826384321978167,496536,489709
+Régression logistique,7603,7171,0.9431803235564908,496536,471780
+Random Forest,7603,7453,0.9802709456793371,496536,493083
+XGBoost,7603,7490,0.9851374457451006,496536,495866

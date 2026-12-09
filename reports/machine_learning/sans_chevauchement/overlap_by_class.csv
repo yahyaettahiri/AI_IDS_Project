@@ -1,0 +1,16 @@
+code,classe,test_complet,exclues,conservees
+0,BENIGN,418991,7459,411532
+1,Bot,390,0,390
+2,DDoS,25603,0,25603
+3,DoS GoldenEye,2057,1,2056
+4,DoS Hulk,34569,53,34516
+5,DoS Slowhttptest,1046,0,1046
+6,DoS slowloris,1077,5,1072
+7,FTP-Patator,1186,0,1186
+8,Heartbleed,2,0,2
+9,Infiltration,7,0,7
+10,PortScan,18139,85,18054
+11,SSH-Patator,644,0,644
+12,Web Attack - Brute Force,294,0,294
+13,Web Attack - Sql Injection,4,0,4
+14,Web Attack - XSS,130,0,130
