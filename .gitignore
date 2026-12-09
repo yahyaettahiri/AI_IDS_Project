@@ -1,0 +1,9 @@
+data/*
+!data/.gitkeep
+*.csv
+*.zip
+*.parquet
+venv/
+.ipynb_checkpoints/
+__pycache__/
+venv/
