@@ -1,0 +1,41 @@
+{
+  "test_rows_full": 504139,
+  "excluded_rows": 7603,
+  "retained_rows": 496536,
+  "cross_match": "Égalité octet par octet des 63 champs CSV, labels exclus",
+  "verified_csv_sha256": {
+    "train.csv": "03010cea97a44f1d7a081fd289460953f9efefde2618d9d20a72fadd86071fe6",
+    "test.csv": "79211a115389b286998bb78d79c3ce33263917e1c1b6cdcb37ec94078e9f4325"
+  },
+  "full_metrics_and_per_class_reports_reproduced": true,
+  "models": [
+    "KNN",
+    "Régression logistique",
+    "Random Forest",
+    "XGBoost"
+  ],
+  "memory": {
+    "seconds": 174.96,
+    "samples": 87,
+    "sample_seconds": 2,
+    "peak_rss": {
+      "seconds": 165.37,
+      "phase": "prédiction Random Forest",
+      "rss_mib": 299.6,
+      "private_mib": 553.5,
+      "free_ram_mib": 1278.4,
+      "commit_headroom_mib": 1825.7
+    },
+    "peak_private": {
+      "seconds": 163.35,
+      "phase": "prédiction Random Forest",
+      "rss_mib": 299.5,
+      "private_mib": 553.8,
+      "free_ram_mib": 1280.8,
+      "commit_headroom_mib": 1825.3
+    },
+    "min_free_ram_mib": 992.8,
+    "min_commit_headroom_mib": 1457.3,
+    "monitor_errors": []
+  }
+}
