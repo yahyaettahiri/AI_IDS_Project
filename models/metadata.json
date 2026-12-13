@@ -1,0 +1,171 @@
+{
+  "mode": "final",
+  "versions": {
+    "python": "3.14.6",
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "pandas": "3.0.3",
+    "scikit-learn": "1.9.0",
+    "xgboost": "3.4.1",
+    "joblib": "1.5.3",
+    "matplotlib": "3.11.0",
+    "seaborn": "0.13.2",
+    "threadpoolctl": "3.5.0"
+  },
+  "random_seed": 42,
+  "cpu_threads": 2,
+  "feature_columns": [
+    "Destination Port",
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Min",
+    "Fwd Packet Length Mean",
+    "Fwd Packet Length Std",
+    "Bwd Packet Length Max",
+    "Bwd Packet Length Min",
+    "Bwd Packet Length Mean",
+    "Bwd Packet Length Std",
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "Flow IAT Mean",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Mean",
+    "Fwd IAT Std",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Total",
+    "Bwd IAT Mean",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Bwd IAT Min",
+    "Fwd PSH Flags",
+    "Fwd URG Flags",
+    "Fwd Header Length",
+    "Bwd Header Length",
+    "Fwd Packets/s",
+    "Bwd Packets/s",
+    "Min Packet Length",
+    "Max Packet Length",
+    "Packet Length Mean",
+    "Packet Length Std",
+    "Packet Length Variance",
+    "FIN Flag Count",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "Down/Up Ratio",
+    "Average Packet Size",
+    "Avg Fwd Segment Size",
+    "Avg Bwd Segment Size",
+    "Subflow Bwd Bytes",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward",
+    "act_data_pkt_fwd",
+    "min_seg_size_forward",
+    "Active Mean",
+    "Active Std",
+    "Active Max",
+    "Active Min",
+    "Idle Mean",
+    "Idle Std",
+    "Idle Max",
+    "Idle Min"
+  ],
+  "input_format": "Matrice (n_flux, n_features) float32, colonnes ordonnées, valeurs standardisées",
+  "preprocessing": {
+    "scaler": "data/scaler.pkl",
+    "encoder": "data/label_encoder.pkl",
+    "features": "data/feature_columns.pkl",
+    "target_column": "Label_encoded"
+  },
+  "classes": {
+    "0": "BENIGN",
+    "1": "Bot",
+    "2": "DDoS",
+    "3": "DoS GoldenEye",
+    "4": "DoS Hulk",
+    "5": "DoS Slowhttptest",
+    "6": "DoS slowloris",
+    "7": "FTP-Patator",
+    "8": "Heartbleed",
+    "9": "Infiltration",
+    "10": "PortScan",
+    "11": "SSH-Patator",
+    "12": "Web Attack - Brute Force",
+    "13": "Web Attack - Sql Injection",
+    "14": "Web Attack - XSS"
+  },
+  "rare_classes": [
+    "Bot",
+    "Heartbleed",
+    "Infiltration",
+    "Web Attack - Brute Force",
+    "Web Attack - Sql Injection",
+    "Web Attack - XSS"
+  ],
+  "input_sha256": {
+    "train.csv": "03010cea97a44f1d7a081fd289460953f9efefde2618d9d20a72fadd86071fe6",
+    "test.csv": "79211a115389b286998bb78d79c3ce33263917e1c1b6cdcb37ec94078e9f4325",
+    "feature_columns.pkl": "5e84a3a6b65555da32fe9cc39f0cbafed0a5673fe7d0a161ede93d0039bd8f73",
+    "label_encoder.pkl": "1cd7984c38c237bdb7f98341797cb3e4ded8e26999a48f613641272ef215ce96",
+    "scaler.pkl": "f8cdcc3b9bdf250dcdee0d028b265e467540512e18ff9a8f2b124030fd8963c9"
+  },
+  "csv_train_rows": 2016552,
+  "csv_test_rows": 504139,
+  "test_rows": 504139,
+  "load_seconds": 38.19634480000241,
+  "models": {
+    "KNN": {
+      "file": "knn.joblib",
+      "train_rows": 50000,
+      "training": {
+        "training_seconds": 0.01201869998476468,
+        "lr_iterations": null,
+        "lr_converged": null,
+        "convergence_warnings": []
+      },
+      "checkpoint_reused": true
+    },
+    "Régression logistique": {
+      "file": "logistic_regression.joblib",
+      "train_rows": 300000,
+      "training": {
+        "training_seconds": 20.25758030000725,
+        "lr_iterations": 115,
+        "lr_converged": true,
+        "convergence_warnings": []
+      },
+      "checkpoint_reused": true
+    },
+    "Random Forest": {
+      "file": "random_forest.joblib",
+      "train_rows": 300000,
+      "training": {
+        "training_seconds": 53.78838139999425,
+        "lr_iterations": null,
+        "lr_converged": null,
+        "convergence_warnings": []
+      },
+      "checkpoint_reused": true
+    },
+    "XGBoost": {
+      "file": "xgboost.json",
+      "train_rows": 300000,
+      "training": {
+        "training_seconds": 73.10402719999547,
+        "lr_iterations": null,
+        "lr_converged": null,
+        "convergence_warnings": []
+      },
+      "checkpoint_reused": true
+    }
+  }
+}

@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #F7F7FC;
+    color: #25243A;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F7F7FC;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4D2E3;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9867F5;
+}
+
+/* Professional Dark SOC Theme */
+.dark-theme {
+  background-color: #0B0F19 !important;
+  color: #E2E8F0;
+}
+
+.dark-theme aside,
+.dark-theme header,
+.dark-theme .bg-white {
+  background-color: #111827 !important;
+  color: #E2E8F0;
+  border-color: rgba(148, 163, 184, 0.12) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25) !important;
+}
+
+.dark-theme .bg-\[\#F7F7FC\],
+.dark-theme .bg-\[\#F8F7FD\],
+.dark-theme .bg-slate-50,
+.dark-theme .bg-gray-50,
+.dark-theme .bg-slate-100,
+.dark-theme .bg-gray-100 {
+  background-color: #1A2234 !important;
+}
+
+.dark-theme .border-slate-200,
+.dark-theme .border-slate-100,
+.dark-theme .border-gray-200,
+.dark-theme .border-gray-100,
+.dark-theme .border-\[\#E7E5F2\] {
+  border-color: rgba(148, 163, 184, 0.12) !important;
+}
+
+.dark-theme .text-slate-900,
+.dark-theme .text-gray-900,
+.dark-theme .text-\[\#25243A\] {
+  color: #F8FAFC !important;
+}
+
+.dark-theme .text-slate-700,
+.dark-theme .text-slate-800,
+.dark-theme .text-gray-700,
+.dark-theme .text-gray-800 {
+  color: #CBD5E1 !important;
+}
+
+.dark-theme .text-slate-500,
+.dark-theme .text-slate-600,
+.dark-theme .text-gray-500,
+.dark-theme .text-gray-600 {
+  color: #94A3B8 !important;
+}
+
+.dark-theme tr:hover {
+  background-color: rgba(99, 102, 241, 0.08) !important;
+}
+
+/* Fix bright gradient boxes (e.g. AI Security Core) and active nav in dark mode */
+.dark-theme .bg-gradient-to-br,
+.dark-theme .bg-\[\#F3F0FF\],
+.dark-theme .bg-\[\#EFEFF8\] {
+  background-image: none !important;
+  background-color: #161E31 !important;
+}
+
+.dark-theme .bg-gradient-to-r {
+  background-image: linear-gradient(to right, rgba(225, 29, 72, 0.18), rgba(15, 23, 42, 0.92)) !important;
+}
+
+.dark-theme [class*="bg-white/"] {
+  background-color: rgba(15, 23, 42, 0.85) !important;
+  color: #F8FAFC !important;
+  border-color: rgba(148, 163, 184, 0.2) !important;
+}
+
+.dark-theme nav button.bg-\[\#F3F0FF\],
+.dark-theme nav button.bg-\[\#EFEFF8\],
+.dark-theme aside button[class*="bg-"] {
+  background-color: rgba(99, 102, 241, 0.16) !important;
+  color: #A5B4FC !important;
+  border: 1px solid rgba(99, 102, 241, 0.3) !important;
+}
+
+.dark-theme input,
+.dark-theme select,
+.dark-theme textarea {
+  background-color: #0F172A !important;
+  color: #F8FAFC !important;
+  border-color: rgba(148, 163, 184, 0.2) !important;
+}
